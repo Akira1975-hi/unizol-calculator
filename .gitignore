@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Vite / tooling caches
+*.cache
+.cache/
+.parcel-cache/
+
+# Environment files (оставь только пример)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS / Editors / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Yarn PnP (если используешь)
+.pnp.cjs
+.pnp.data.json
+.pnp.loader.mjs
+.pnp.js
+.pnp/
